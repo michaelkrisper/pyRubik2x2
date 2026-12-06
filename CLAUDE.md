@@ -14,7 +14,7 @@ pytest                                        # test_rubik.py, ~4 s (pre-calcula
 ruff check                                    # ruff.toml: E, F, W, I, UP (UP031 off); 120 cols
 ```
 
-CI (`.github/workflows/ci.yml`) runs ruff on 3.14 and pytest on 3.9 to 3.14.
+CI (`.github/workflows/ci.yml`) runs ruff on 3.15 and pytest on 3.9 to 3.15.
 
 ## Architecture
 

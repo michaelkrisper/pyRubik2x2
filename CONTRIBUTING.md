@@ -32,4 +32,4 @@ pytest      # run the test suite
 ruff check  # lint
 ```
 
-CI runs both on every pull request against Python 3.9 to 3.14.
+CI runs both on every pull request against Python 3.9 to 3.15.

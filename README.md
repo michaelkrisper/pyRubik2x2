@@ -85,7 +85,7 @@ pytest      # run the test suite
 ruff check  # lint
 ```
 
-CI runs both on every push and pull request against Python 3.9 to 3.14.
+CI runs both on every push and pull request against Python 3.9 to 3.15.
 Every merge to `main` is tagged with the next patch version; bundled releases
 with release notes come from the Release workflow.
 
